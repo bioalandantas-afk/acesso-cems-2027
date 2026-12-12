@@ -1,42 +1,5 @@
-ACESSO CEMS 2027 — MOBILE 0.4 (PWA)
+ACESSO CEMS 2027 — v0.5 FUNCIONÁRIOS
 
-Android e iOS: um único código, aplicação web instalável. Não é APK ou IPA.
-Sem WhatsApp, sem mensalidade do software e sem publicação nas lojas.
-
-TESTE NO PC WINDOWS
-1. Extraia o ZIP. Com Python instalado, execute TESTAR_PC.bat.
-2. Se a página não abrir, acesse http://localhost:8765 no Chrome/Edge.
-3. Clique Iniciar terminal, permita a câmera. Na primeira leitura é preciso internet
-   para carregar as bibliotecas de detecção facial ou QR.
-
-INSTALAÇÃO NO CELULAR/TABLET
-1. Hospede os arquivos index.html, style.css, app.js, manifest.webmanifest,
-   sw.js e os dois ícones em uma hospedagem estática HTTPS. Exemplo: GitHub Pages
-   em repositório público (não publique arquivos de alunos ou cadastros).
-   Não basta abrir o index.html diretamente ou usar endereço HTTP do PC na rede.
-2. Android: abra a URL HTTPS no Chrome, menu > Instalar app ou Adicionar à tela inicial.
-3. iPhone/iPad: abra a URL HTTPS no Safari, Compartilhar > Adicionar à Tela de Início.
-4. Abra o ícone, toque Iniciar terminal e autorize a câmera. Em iOS, a permissão e
-   retomada da câmera podem depender de um toque. Mantenha a tela ativa.
-
-MODO ADMINISTRAÇÃO
-Crie PIN de 6 a 12 dígitos no primeiro acesso. Escolha detecção facial ou QR Code,
-entrada/saída e som. Salve e volte à tela principal. Para QR Code, cadastre um código
-aleatório e gere um QR contendo exatamente esse texto em um gerador de QR confiável
-(sem nomes ou dados pessoais). Utilize crachás fictícios em testes.
-CSV disponível no painel. Cadastros e registros ficam no armazenamento do navegador.
-
-LIMITES E PRIVACIDADE
-A detecção facial apenas verifica a presença de um rosto, não faz reconhecimento
-1:N, não cadastra biometria, não grava imagens e não registra presença nesse modo.
-No QR, registra o crachá, não verifica a identidade da pessoa. Sem catraca, diário,
-WhatsApp ou sincronização com o Windows. A voz depende do suporte/vozes do aparelho.
-O PIN é uma proteção básica de interface, não criptografa o armazenamento. Não use
-com dados reais de alunos até existir controle de acesso, segurança e avaliação LGPD.
-Limpar dados do navegador, desinstalar ou perder o aparelho pode apagar os registros.
-O app tenta manter arquivos em cache para uso offline após o primeiro carregamento;
-a disponibilidade das bibliotecas em cache varia com o navegador. A primeira carga
-baixa código/modelo de terceiros, mas o processamento de vídeo é no aparelho.
-Não é um modo quiosque bloqueado pelo sistema operacional; use Acesso Guiado no iOS
-ou fixação de app no Android, quando disponível. Sem garantia de tela sempre ativa.
-Código verificado sintaticamente, mas não executado em celulares reais neste ambiente.
+Publicar os arquivos deste ZIP extraídos na raiz do repositório existente. O JSON com a lista de funcionários é separado e privado: NÃO envie ao GitHub. Não envie PDF, fotos, registros ou outros dados pessoais.
+Depois da atualização, abra o app; em Administração crie PIN novo de 6 a 12 dígitos, importe o JSON privado pelo seletor de arquivos. Cadastros locais não migram da versão anterior. Entrada e Saída ficam na tela principal; escolha movimento, selecione funcionário e confirme com supervisão. Exportação CSV na Administração.
+Câmera opcional: detecta presença de rosto, não identifica e não grava fotos. Voz depende de suporte do navegador. Sem QR Code, WhatsApp, autenticação biométrica, servidor, sincronização ou controle físico de porta. PIN de administração é apenas barreira de interface. Armazenamento local sem criptografia, pode ser apagado pelo navegador; exporte regularmente e mantenha registros em local institucional protegido. Não usar como controle de ponto oficial sem validação jurídica e técnica. Protótipo não testado em aparelhos físicos. O modelo de detecção usa dependências externas no primeiro carregamento.
